@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jeje Helloo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <div class="institucion">
+                <img src="cute.jpg" width="100 px">
+
+                <div>
+                    <h1>CBTis No. 56</h1>
+                    <p>Centro de Bachillerato Tecnológico industrial y de servicios</p>
+                    <p>Boleta de calificaciones</p>
+                </div>
+            </div>
+
+            
+        </header>
+
+        <section class="datos">
+            <h2>Datos del estudiante</h2>
+
+            <div class="datos-grid">
+                <p><strong>Nombre:</strong> Nombre del estudiante</p>
+                <p><strong>Especialidad:</strong> Técnico en Programación</p>
+                <p><strong>Semestre:</strong> Cuarto</p>
+                <p><strong>Grupo:</strong> A</p>
+                <p><strong>Turno:</strong> Vespertino</p>
+            </div>
+        </section>
+
+        <section class="calificaciones">
+            <h2>Boleta de Calificaciones</h2>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Asignatura</th>
+                            <th>1er parcial</th>
+                            <th>2do parcial</th>
+                            <th>3er parcial</th>
+                            <th>Promedio</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabla-calificaciones">
+                        <!-- Las materias se agregarán con JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="resumen">
+            <div class="promedio">
+                <span>Promedio general</span>
+                <strong id="promedio-general">0.00</strong>
+            </div>
+
+           
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
